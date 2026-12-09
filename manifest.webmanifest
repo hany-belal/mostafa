@@ -1,0 +1,19 @@
+{
+  "name": "MOSTAFA & SUHA Wedding Invitation",
+  "short_name": "M & S Wedding",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#170308",
+  "theme_color": "#26070d",
+  "description": "Wedding invitation for Mostafa and Suha",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
