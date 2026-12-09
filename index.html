@@ -1,49 +1,45 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#fffaf2">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="دعوة مصطفى وسها">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fffdf8"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="مصطفى وسها">
 <title>دعوة زفاف مصطفى وسها</title>
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fffaf3;color:#30251d;font-family:Tahoma,Arial,sans-serif}
-.page{min-height:100vh;padding:20px 14px;background:radial-gradient(ellipse at center,#fffefa 0%,#fff9f0 68%,#f7ecdc 100%);position:relative;overflow:hidden}
-.card{max-width:760px;min-height:calc(100vh - 40px);margin:auto;position:relative;text-align:center;padding:35px 22px 28px;border:1px solid #c69b51;outline:1px solid #e7d3a8;outline-offset:-8px;box-shadow:0 10px 45px #7e5d2615;background:rgba(255,255,255,.76)}
-.top-flower,.bottom-flower{position:absolute;font-size:clamp(45px,9vw,85px);filter:drop-shadow(0 4px 5px #ad85442a);line-height:1}
-.top-flower{top:14px;left:16px}.bottom-flower{bottom:14px;right:16px}
-.ornament{color:#b58a43;font-size:25px;letter-spacing:7px;margin:4px auto 14px}
-.kicker{font-size:clamp(21px,5vw,30px);color:#9a712e;margin:12px 0}
-.intro{font-size:clamp(16px,4vw,21px);line-height:2;margin:14px 0 8px}
-.names{font-family:Georgia,serif;font-size:clamp(39px,10vw,76px);line-height:1.45;margin:8px 0;color:#a4772f;text-shadow:0 2px 0 #f2e1bb}
-.english{direction:ltr;font-family:Georgia,serif;letter-spacing:3px;font-size:clamp(19px,5vw,29px);color:#4b3927;margin:0 0 12px}
-.rule{display:flex;align-items:center;gap:12px;max-width:390px;margin:15px auto;color:#b58a43}.rule:before,.rule:after{content:"";height:1px;background:#caa65f;flex:1}
-.details{display:grid;grid-template-columns:repeat(3,1fr);max-width:600px;margin:22px auto 20px;border-top:1px solid #e3cfaa;border-bottom:1px solid #e3cfaa;padding:15px 0}
-.detail{padding:6px 8px;border-left:1px solid #e3cfaa}.detail:last-child{border-left:0}
-.symbol{font-size:25px;color:#b58a43}.label{display:block;color:#9a712e;font-size:16px;margin:6px 0}.value{display:block;font-size:clamp(15px,3.6vw,20px);line-height:1.7}
-.venue{font-size:clamp(26px,6vw,40px);color:#9a712e;margin-top:20px}.hall{font-size:clamp(21px,5vw,28px);margin:8px}
-.map{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin:20px auto 8px;padding:13px 22px;border:1px solid #b58a43;border-radius:40px;color:#fff;background:linear-gradient(135deg,#bd9854,#8f672b);text-decoration:none;font-size:17px;box-shadow:0 5px 14px #b58a4328}
-.map:active{transform:scale(.98)}.footer{font-size:clamp(17px,4vw,21px);line-height:2;color:#98702f;margin:18px auto 8px}
-#intro{position:fixed;z-index:5;inset:0;background:radial-gradient(circle,#fffefa,#f5e8d2);display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:25px;transition:opacity .8s,visibility .8s}
-#intro .flower{font-size:65px}#intro h1{font-size:clamp(38px,9vw,65px);font-weight:400;color:#a4772f;margin:12px 0;line-height:1.5}#intro p{font-size:19px;line-height:1.8}
-#open{background:linear-gradient(135deg,#bd9854,#8f672b);color:white;border:1px solid #e0c98f;border-radius:35px;padding:14px 28px;font:inherit;font-size:19px}
+:root{--gold:#b28a48;--ink:#33291f;--soft:#f4ead8}*{box-sizing:border-box}
+body{margin:0;background:#fffdf8;color:var(--ink);font-family:Tahoma,Arial,sans-serif}
+#intro{position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;background:radial-gradient(ellipse,#fff 0%,#fbf5e9 100%);transition:opacity .9s,visibility .9s}
 #intro.hide{opacity:0;visibility:hidden;pointer-events:none}
-@media(max-width:480px){.card{padding:28px 15px}.details{grid-template-columns:1fr;max-width:300px}.detail{border-left:0;border-bottom:1px solid #e3cfaa;padding:10px}.detail:last-child{border:0}.top-flower{top:12px;left:10px}.bottom-flower{bottom:12px;right:10px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
-</style>
-</head>
+#intro .small-flower{font-size:56px;color:var(--gold)}#intro h1{font-size:clamp(40px,9vw,68px);font-weight:400;color:var(--gold);line-height:1.45;margin:12px 0}#intro p{font-size:19px;line-height:1.9}
+button,.map{font-family:inherit}#open{border:1px solid var(--gold);border-radius:40px;background:linear-gradient(135deg,#c6a66c,#9b7334);color:#fff;padding:14px 30px;font-size:18px}
+.page{min-height:100vh;padding:16px;background:linear-gradient(135deg,#fffdf8,#fff 50%,#f9f1e4);position:relative}
+.card{position:relative;max-width:760px;min-height:calc(100vh - 32px);margin:auto;padding:clamp(32px,7vw,60px) clamp(17px,5vw,48px) 35px;text-align:center;background:rgba(255,255,255,.82);border:1px solid #c9a66a;outline:1px solid #e9d8b8;outline-offset:-7px;overflow:hidden}
+.corner{position:absolute;width:clamp(90px,24vw,175px);height:auto;opacity:.95;pointer-events:none}.tl{top:0;left:0}.br{bottom:0;right:0;transform:rotate(180deg)}
+.ornament{color:var(--gold);font-size:23px;letter-spacing:5px;margin:5px auto 17px}
+.kicker{font-size:clamp(22px,5vw,30px);color:#9d783e;margin:14px 0}
+.intro{font-size:clamp(16px,4vw,21px);line-height:2;margin:15px 0}
+.names{font-size:clamp(42px,10vw,79px);font-weight:400;line-height:1.5;margin:10px 0;color:#9d783e;text-shadow:0 2px 0 #f4e7cf}
+.names span{font-family:Georgia,serif;font-size:.65em;color:#c1a16a;display:inline-block;margin:0 5px}
+.english{direction:ltr;font-family:Georgia,serif;letter-spacing:3px;font-size:clamp(18px,4.5vw,27px);color:#544431;margin:0 0 15px}
+.rule{display:flex;align-items:center;gap:12px;max-width:380px;margin:18px auto;color:var(--gold)}.rule:before,.rule:after{content:"";height:1px;background:#d6bd91;flex:1}
+.details{display:grid;grid-template-columns:repeat(3,1fr);max-width:610px;margin:24px auto;border-block:1px solid #e7d6b8;padding:15px 0}
+.detail{padding:7px 10px;border-left:1px solid #e7d6b8}.detail:last-child{border:0}
+.symbol{font-size:25px;color:var(--gold)}.label{display:block;color:#9d783e;font-size:16px;margin:6px 0}.value{display:block;font-size:clamp(15px,3.6vw,20px);line-height:1.8}
+.venue{font-family:Georgia,serif;direction:ltr;font-size:clamp(25px,6vw,40px);color:#9d783e;margin-top:22px}.hall{font-size:clamp(20px,5vw,28px);margin:9px}
+.map{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin:18px auto 8px;padding:13px 22px;border:1px solid var(--gold);border-radius:40px;color:white;background:linear-gradient(135deg,#c6a66c,#9b7334);text-decoration:none;font-size:17px;box-shadow:0 5px 18px #b28a4826}
+.footer{font-size:clamp(17px,4vw,21px);line-height:2;color:#92703c;margin:18px auto 8px}
+@media(max-width:480px){.page{padding:8px}.card{min-height:calc(100vh - 16px);padding:36px 15px 30px}.details{grid-template-columns:1fr;max-width:280px}.detail{border-left:0;border-bottom:1px solid #e7d6b8;padding:10px}.detail:last-child{border:0}.corner{width:105px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
 <body>
-<div id="intro"><div class="flower">🤍🌹</div><div class="ornament">✦ ─── ♡ ─── ✦</div><p>بداية حكاية جميلة وعمر مليان بالحب</p><h1>مصطفى &amp; سها</h1><p>الخميس ١٧ ديسمبر ٢٠٢٦</p><button id="open">افتح الدعوة ♡</button></div>
+<div id="intro"><div class="small-flower">❀</div><div class="ornament">✦ ───── ♡ ───── ✦</div><p>بداية حكاية جميلة وعمر مليان بالحب</p><h1>مصطفى <span style="font-size:.6em">&amp;</span> سها</h1><p>الخميس ١٧ ديسمبر ٢٠٢٦</p><button id="open">افتح الدعوة ♡</button></div>
 <main class="page"><article class="card">
-<div class="top-flower">🤍🌿</div><div class="bottom-flower">🌹🤍</div>
+<svg class="corner tl" viewBox="0 0 180 180" fill="none" aria-hidden="true"><g stroke="#b28a48" stroke-width="1.5"><path d="M4 90C30 55 50 30 94 4M7 65C35 53 48 31 51 8M29 40C49 45 65 36 75 17M4 112C34 90 46 72 48 49M43 67C67 73 83 63 96 43"/><path d="M22 75C3 58 8 42 23 40C36 42 39 58 22 75ZM47 45C30 28 36 12 50 12C64 14 65 29 47 45ZM75 32C61 17 68 4 80 5C93 8 92 22 75 32Z" fill="#fffdf8"/><path d="M28 76Q49 88 57 108Q36 102 28 76ZM55 53Q76 64 84 83Q63 77 55 53Z" fill="#e5eadb"/></g></svg>
+<svg class="corner br" viewBox="0 0 180 180" fill="none" aria-hidden="true"><g stroke="#b28a48" stroke-width="1.5"><path d="M4 90C30 55 50 30 94 4M7 65C35 53 48 31 51 8M29 40C49 45 65 36 75 17M4 112C34 90 46 72 48 49M43 67C67 73 83 63 96 43"/><path d="M22 75C3 58 8 42 23 40C36 42 39 58 22 75ZM47 45C30 28 36 12 50 12C64 14 65 29 47 45ZM75 32C61 17 68 4 80 5C93 8 92 22 75 32Z" fill="#fffdf8"/><path d="M28 76Q49 88 57 108Q36 102 28 76ZM55 53Q76 64 84 83Q63 77 55 53Z" fill="#e5eadb"/></g></svg>
 <div class="ornament">✦ ───── ♡ ───── ✦</div>
 <div class="kicker">دعوة لحضور حفل زفاف</div>
 <p class="intro">بكل الحب والفرحة، يسعدنا دعوتكم<br>لمشاركتنا أجمل لحظات العمر في زفاف</p>
-<h1 class="names">مصطفى <span style="font-size:.7em">&amp;</span> سها</h1>
-<div class="english">MOSTAFA &amp; SUHA</div>
-<div class="rule">♡</div>
-<p class="intro">وذلك بمشيئة الله تعالى يوم</p>
+<h1 class="names">مصطفى <span>&amp;</span> سها</h1><div class="english">MOSTAFA &amp; SUHA</div>
+<div class="rule">♡</div><p class="intro">وذلك بمشيئة الله تعالى يوم</p>
 <div class="details">
 <div class="detail"><div class="symbol">♧</div><span class="label">اليوم</span><span class="value">الخميس</span></div>
 <div class="detail"><div class="symbol">▦</div><span class="label">التاريخ</span><span class="value">١٧ ديسمبر ٢٠٢٦</span></div>
@@ -51,8 +47,7 @@
 </div>
 <div class="venue">New Land Resort</div><div class="hall">قاعة هاسيندا · Hacienda Hall</div>
 <a class="map" href="https://maps.app.goo.gl/zXEtrnApj2QRL6kF7" target="_blank" rel="noopener">⌖ <span>افتح موقع الفرح على خرائط جوجل</span> ↗</a>
-<div class="footer">حضوركم يشرفنا ويفرح قلوبنا<br>وبوجودكم تكتمل فرحتنا ♡</div>
-<div class="ornament">✦ ───── ♡ ───── ✦</div>
+<div class="footer">حضوركم يشرفنا ويفرح قلوبنا<br>وبوجودكم تكتمل فرحتنا ♡</div><div class="ornament">✦ ───── ♡ ───── ✦</div>
 </article></main>
 <script>document.getElementById('open').addEventListener('click',()=>document.getElementById('intro').classList.add('hide'));</script>
 </body></html>
